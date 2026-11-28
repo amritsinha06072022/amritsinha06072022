@@ -14,7 +14,7 @@ Artificial Intelligence MSci student at King's College London, interested in mac
 **Lead Developer, [Path2](https://github.com/Path2London)** (Oct 2026 to present)
 Path2 is an early-stage startup that connects students with courses from established providers to help them break into consulting.
 - Fixed a deployment fault that had taken the website offline.
-- Rebuilt the site from a single HTML file into a maintainable HTML, CSS and JavaScript codebase: [Path2Website](https://github.com/Path2London/Path2Website). **[Website Available](https://path2.co.uk/)**
+- Rebuilt the site from a single HTML file into a maintainable HTML, CSS and JavaScript codebase: [Path2Website](https://github.com/Path2London/Path2Website). Website: [Website](https://path2.co.uk/)
 - Co-wrote a 10-week technical roadmap, including a planned course-matching chatbot.
 
 ## My Best Projects
